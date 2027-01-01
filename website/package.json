@@ -8,11 +8,11 @@
 		"preview": "astro preview --port 4392"
 	},
 	"devDependencies": {
-		"@astrojs/starlight": "0.42.6",
-		"astro": "7.4.0",
-		"astro-mermaid": "2.2.0",
+		"@astrojs/starlight": "0.43.4",
+		"astro": "7.5.4",
+		"astro-mermaid": "2.2.2",
 		"mermaid": "12.2.0",
-		"starlight-links-validator": "0.27.0",
+		"starlight-links-validator": "0.27.2",
 		"starlight-sidebar-topics": "0.9.0"
 	},
 	"packageManager": "pnpm@12.14.0"
